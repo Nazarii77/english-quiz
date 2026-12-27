@@ -1,0 +1,300 @@
+AIR|What we breathe in and out.|повітря|Open the window for some fresh air.
+AIRPORT|A place where planes take off and land.|аеропорт|We took a taxi to the airport.
+ALPHABET|All the letters from A to Z in order.|алфавіт|We sing the alphabet at school.
+APPLE|A red or green fruit that grows on a tree.|яблуко|I ate an apple after lunch.
+ARM|The part of your body between your shoulder and your hand.|рука|He raised his left arm.
+AUNT|Your mother’s or father’s sister.|тітка|My aunt lives in London.
+BABY|A very young child.|немовля|The baby is asleep.
+BACK|The part of your body you lie on when you look up at the sky.|спина|I lay on my back in the grass.
+BACKPACK|A bag you carry on your shoulders.|рюкзак|My lunch is in my backpack.
+BAG|You carry your shopping in it.|сумка|I put the bread in my bag.
+BALL|A round toy you can kick or throw.|м’яч|Throw the ball to me.
+BANANA|A long yellow fruit you peel before eating.|банан|I had a banana for breakfast.
+BASKET|A container with a handle for carrying fruit or eggs.|кошик|The basket is full of apples.
+BATH|You take one in a tub of warm water.|ванна|I take a bath before bed.
+BATHROOM|The room where you have a shower.|ванна кімната|The bathroom is upstairs.
+BEACH|A place by the sea where you can play in the sand.|пляж|We spent Sunday at the beach.
+BEAR|A large animal that loves honey and sleeps through the winter.|ведмідь|A brown bear caught a fish.
+BED|You sleep in it at night.|ліжко|The cat is under my bed.
+BEDROOM|The room where you sleep.|спальня|My bedroom has two windows.
+BEE|A small flying insect that makes honey.|бджола|A bee landed on a flower.
+BELL|It rings at the end of a lesson.|дзвінок|We heard the school bell.
+BELT|You wear it around your waist to hold up your trousers.|ремінь|He wears a brown belt.
+BICYCLE|A vehicle with two wheels and pedals.|велосипед|She rides her bicycle to school.
+BIRD|An animal with feathers and wings.|птах|A small bird sat in the tree.
+BIRTHDAY|The day each year when you get a year older.|день народження|Today is my birthday.
+BLACK|The colour of a very dark night.|чорний|He has a black coat.
+BLANKET|A warm cover you put over yourself in bed.|ковдра|I need another blanket tonight.
+BLUE|The colour of the sky on a clear day.|синій|She has a blue dress.
+BOAT|A small vehicle for travelling on water.|човен|We took a boat across the lake.
+BOOK|You read its pages to enjoy a story.|книжка|I read a book on the train.
+BOOT|A shoe that covers your ankle and part of your leg.|чобіт|There is a stone in my boot.
+BOTTLE|A tall container with a narrow top for drinks.|пляшка|We shared a bottle of water.
+BOWL|A deep round dish for soup.|миска|She gave me a bowl of soup.
+BOX|A container with flat sides, often made of cardboard.|коробка|The shoes are in a box.
+BOY|A male child.|хлопчик|The boy is playing outside.
+BREAD|You cut it into slices to make a sandwich.|хліб|Dad buys fresh bread every day.
+BREAKFAST|The first meal of the day.|сніданок|We eat breakfast at seven.
+BROTHER|A boy or man who has the same parents as you.|брат|My brother plays the guitar.
+BROWN|The colour of chocolate or coffee.|коричневий|Her eyes are brown.
+BRUSH|You use it to make your hair neat.|щітка|I use a brush on my hair.
+BUS|A large road vehicle that picks people up at stops.|автобус|We go to school by bus.
+BUTTER|A yellow food made from cream that you spread on bread.|вершкове масло|I like butter on my toast.
+BUTTON|A small round thing you push through a hole to close your shirt.|ґудзик|My shirt lost a button.
+CAKE|A sweet food that often has candles on top at a party.|торт|We made a cake for Anna.
+CAMERA|You use it to take photos.|фотоапарат|I took my camera to the zoo.
+CAR|A small road vehicle with four wheels for a few people.|автомобіль|Our car is red.
+CARROT|A long orange vegetable that grows in the ground.|морква|The rabbit ate a carrot.
+CAT|A pet that says meow.|кіт|My cat sleeps on the sofa.
+CHAIR|A seat for one person with a back and usually four legs.|стілець|Please sit on this chair.
+CHEESE|A food made from milk that melts on pizza.|сир|I put cheese on my sandwich.
+CHICKEN|A farm bird that gives us eggs.|курка|Our chicken laid an egg.
+CHILD|A young person who is not yet an adult.|дитина|The child held my hand.
+CHOCOLATE|A sweet brown food made from cocoa.|шоколад|She gave me a bar of chocolate.
+CIRCLE|A round shape with no corners.|коло|Draw a circle on the paper.
+CLEAN|To take the dirt off something.|чистити|I clean my shoes every Sunday.
+CLOCK|It tells you the time on a wall.|годинник|The clock says five.
+CLOSE|To shut a door or window.|зачиняти|Please close the door.
+CLOUD|A white or grey shape in the sky that can bring rain.|хмара|A dark cloud covered the sun.
+COAT|A warm piece of clothing you wear over your clothes outside.|пальто|Put on your coat before you go.
+COFFEE|A hot dark drink made from beans.|кава|Mum drinks coffee with milk.
+COLD|The opposite of hot.|холодний|The water is cold.
+COMPUTER|A machine with a screen and keyboard for work or games.|комп’ютер|I do my homework on the computer.
+COOK|To make food using heat.|готувати|We cook dinner together.
+COOKIE|A small round sweet snack, often with chocolate chips.|печиво|I saved a cookie for you.
+COW|A large farm animal that says moo and gives us milk.|корова|The cow is eating grass.
+CUP|A small container with a handle for tea or coffee.|чашка|I made a cup of tea.
+DANCE|To move your body to music.|танцювати|We love to dance at parties.
+DAUGHTER|A female child in a family.|донька|Their daughter is six.
+DAY|A period of twenty-four hours.|день|I walk to school every day.
+DESK|A table where you sit to write or study.|письмовий стіл|My desk is by the window.
+DINNER|The main meal many people eat in the evening.|вечеря|We had fish for dinner.
+DOCTOR|A person who helps you when you are ill.|лікар|I went to see the doctor.
+DOG|A pet that barks and likes to go for walks.|собака|Our dog loves the park.
+DOOR|You open it to enter a room.|двері|Someone is at the door.
+DRAW|To make a picture with a pen or pencil.|малювати|Can you draw a horse?
+DRESS|A piece of clothing with a top and a skirt joined together.|сукня|I wore a green dress.
+DRINK|To take water or juice into your mouth and swallow it.|пити|I drink water after a run.
+DRIVE|To sit behind the wheel and make a car go.|керувати автомобілем|Can you drive a car?
+DUCK|A bird that swims and says quack.|качка|A duck swam across the pond.
+EAR|One of the two parts of your head that you hear with.|вухо|My left ear hurts.
+EAT|To put food in your mouth and swallow it.|їсти|We eat lunch at school.
+EGG|A chicken lays one of these.|яйце|I had a boiled egg.
+EIGHT|The number after seven.|вісім|There are eight chairs here.
+ELEPHANT|A very large grey animal with a long trunk.|слон|The elephant has big ears.
+ENGLISH|The language spoken in London and New York.|англійська мова|We speak English in class.
+EVENING|The part of the day after the afternoon and before night.|вечір|We watch TV in the evening.
+EYE|One of the two parts of your face that you see with.|око|He closed one eye.
+FACE|The front of your head, with your eyes, nose and mouth.|обличчя|Wash your face before bed.
+FAMILY|Your parents, children and other relatives.|родина|My family lives in Kyiv.
+FARM|A place where people grow food or keep cows and sheep.|ферма|My uncle works on a farm.
+FATHER|Your male parent.|батько|My father makes good soup.
+FEET|You stand on them and put shoes on them.|ступні|My feet are cold.
+FINGER|One of the five long parts of your hand.|палець руки|I wear a ring on this finger.
+FISH|An animal that lives in water and has fins.|риба|I saw a fish in the river.
+FIVE|The number of fingers on one hand.|п’ять|I have five pencils.
+FLOOR|The part of a room you walk on.|підлога|The toys are on the floor.
+FLOWER|The colourful part of a plant that bees visit.|квітка|She picked a yellow flower.
+FLY|To move through the air like a bird.|літати|Birds fly over our house.
+FOOD|What people and animals need to eat.|їжа|There is food in the fridge.
+FOOTBALL|A game where two teams kick a ball into a goal.|футбол|We play football after school.
+FORK|You use it with a knife to eat dinner.|виделка|I eat pasta with a fork.
+FOUR|The number of legs on a cat.|чотири|There are four apples left.
+FOX|A wild animal like a small dog with red fur and a big tail.|лисиця|A fox ran into the woods.
+FRIDGE|A large kitchen machine that keeps food cold.|холодильник|The milk is in the fridge.
+FRIEND|Someone you like and enjoy spending time with.|друг|My best friend sits next to me.
+FROG|A small green animal that jumps and lives near water.|жаба|A frog jumped into the pond.
+FRUIT|Apples, pears and bananas are all kinds of this food.|фрукти|We eat fresh fruit every day.
+GAME|Something you play for fun, like chess.|гра|Let’s play a game together.
+GARDEN|A place by a house where people grow flowers or vegetables.|сад|We grow apples in our garden.
+GIRAFFE|A tall animal with a very long neck and brown spots.|жирафа|The giraffe ate leaves from a tall tree.
+GIRL|A female child.|дівчинка|The girl has a little dog.
+GLASS|A drinking container you can usually see through.|склянка|Please bring me a glass of water.
+GOAT|A farm animal with horns and often a little beard.|коза|The goat ate some leaves.
+GRANDMA|A short name for your mother’s or father’s mother.|бабуся|Grandma made us pancakes.
+GRANDPA|A short name for your mother’s or father’s father.|дідусь|I go fishing with Grandpa.
+GRAPE|A small green or purple fruit used to make wine.|виноградина|I picked a grape from the bunch.
+GRASS|Short green plants that cover the ground in a park.|трава|We sat on the grass.
+GREEN|The colour of fresh grass.|зелений|He has a green bike.
+GUITAR|An instrument with six strings that you play with your fingers.|гітара|She plays the guitar at home.
+HAIR|It grows on your head and you can cut or brush it.|волосся|My hair is long.
+HAND|The part at the end of your arm with five fingers.|кисть руки|Please raise your hand.
+HAPPY|How you feel when something good makes you smile.|щасливий|I am happy to see you.
+HAT|You wear it on your head to keep out the sun.|капелюх|She wore a big sun hat.
+HEAD|The part of your body above your neck.|голова|He shook his head.
+HEAR|To notice a sound with your ears.|чути|I can hear the birds.
+HEART|The part of your body that beats in your chest.|серце|My heart beats fast when I run.
+HOME|The place where you live.|дім|We went home after school.
+HONEY|A sweet golden food made by bees.|мед|I put honey in my tea.
+HORSE|A large animal people ride that can run very fast.|кінь|I rode a horse on the farm.
+HOSPITAL|A place where sick people can stay and see doctors.|лікарня|My sister works at the hospital.
+HOT|The opposite of cold.|гарячий|The soup is still hot.
+HOUSE|A building where a family lives.|будинок|Our house has a red roof.
+ICE|Water that is so cold it becomes hard.|лід|I put ice in my drink.
+JACKET|A short coat that you wear outside.|куртка|Take your jacket with you.
+JAM|A sweet food made by cooking fruit and sugar together.|джем|I like jam on bread.
+JEANS|Trousers made of strong cloth that is often blue.|джинси|My new jeans are blue.
+JUICE|A drink made by pressing fruit.|сік|We had orange juice with breakfast.
+JUMP|To push yourself up off the ground with your feet.|стрибати|I can jump over the box.
+KEY|A small metal object you turn to open a lock.|ключ|I lost my house key.
+KITCHEN|The room where you cook meals.|кухня|Dad is in the kitchen.
+KITE|A toy you fly on a string in the wind.|повітряний змій|My kite is high in the sky.
+KITTEN|A very young cat.|кошеня|The kitten is playing with a ball.
+KNEE|The part in the middle of your leg that bends.|коліно|I fell and hurt my knee.
+KNIFE|You use it to cut bread or meat.|ніж|This knife is very sharp.
+LAKE|A large area of water with land all around it.|озеро|We swam in the lake.
+LAMP|A light you can put on a desk or beside your bed.|лампа|Please turn on the lamp.
+LAPTOP|A small computer you can fold and carry.|ноутбук|I put my laptop in my bag.
+LAUGH|To make a happy sound when something is funny.|сміятися|Your jokes make me laugh.
+LEAF|A flat green part of a tree that can fall in autumn.|листок|A yellow leaf fell on my hat.
+LEG|One of the two long parts of your body you walk on.|нога|She can stand on one leg.
+LEMON|A yellow fruit with a very sour taste.|лимон|I like tea with lemon.
+LESSON|A period of time when a teacher helps you learn.|урок|Our first lesson is English.
+LETTER|A message you write and send in an envelope.|лист|I wrote a letter to my aunt.
+LIBRARY|A place where you can borrow books to read at home.|бібліотека|We got three books from the library.
+LION|A big wild cat whose male has long hair around its head.|лев|The lion slept under a tree.
+LISTEN|To pay attention to a sound or to someone speaking.|слухати|I listen to music on the bus.
+LUNCH|The meal you eat in the middle of the day.|обід|We had lunch at noon.
+MAN|An adult male person.|чоловік|The man is reading a book.
+MAP|A picture that shows roads, towns or countries.|карта|Can you show me Kyiv on the map?
+MARKET|A place where people sell food at small outdoor stands.|ринок|We buy fruit at the market.
+MEAT|Food from animals, like beef or chicken.|м’ясо|My sister does not eat meat.
+MELON|A large sweet fruit with thick skin and many seeds inside.|диня|We shared a slice of melon.
+MILK|A white drink that comes from cows.|молоко|I drink a glass of milk every morning.
+MIRROR|You look in it to see your own face.|дзеркало|He smiled at himself in the mirror.
+MONDAY|The day after Sunday.|понеділок|School starts on Monday.
+MONEY|You use it to pay for things.|гроші|I need money for the bus.
+MONKEY|An animal with hands like ours that often climbs trees.|мавпа|The monkey took a banana.
+MONTH|One of the twelve parts of a year.|місяць|May is my favourite month.
+MOON|The round object that goes around Earth and shines at night.|місяць|Look at the moon tonight.
+MORNING|The part of the day between waking up and noon.|ранок|I walk my dog every morning.
+MOTHER|Your female parent.|мати|My mother is a teacher.
+MOUSE|A small animal with a long thin tail that cats like to catch.|миша|A mouse ran under the table.
+MOUTH|The part of your face you open to eat or speak.|рот|Open your mouth and say hello.
+MUSIC|You can sing or dance to it.|музика|We love listening to music.
+NAME|The word people use to call you.|ім’я|My name is Max.
+NECK|The part of your body between your head and shoulders.|шия|She wore a scarf around her neck.
+NIGHT|The dark part of the day when most people sleep.|ніч|I saw stars last night.
+NINE|The number between eight and ten.|дев’ять|My sister is nine years old.
+NOSE|The part of your face you use to smell things.|ніс|My nose is cold.
+NOTEBOOK|A small book with empty pages for writing in.|зошит|Write your name in your notebook.
+NUMBER|You use one to say how many things there are.|число|Seven is my favourite number.
+NURSE|A person who cares for sick people and helps doctors.|медсестра|The nurse gave me some water.
+ONION|A vegetable that can make you cry when you cut it.|цибуля|I cut an onion for the soup.
+OPEN|To move a door so you can walk through it.|відчиняти|Please open the window.
+ORANGE|A round fruit with the same colour as a carrot.|апельсин|I had an orange for lunch.
+OVEN|The part of a kitchen where you bake cakes.|духовка|The bread is in the oven.
+PAGE|One side of a sheet of paper in a book.|сторінка|Turn to page ten.
+PAINT|To make a picture with colours and a brush.|малювати фарбами|I like to paint flowers.
+PAPER|You write or draw on a sheet of this.|папір|I need some paper and a pen.
+PARK|A green place in a town where people walk and play.|парк|We had a picnic in the park.
+PEAR|A green or yellow fruit that is wider at the bottom.|груша|This pear is sweet.
+PEN|You write with it using ink.|ручка|I need a blue pen.
+PENCIL|You write with it and can rub out the marks.|олівець|Draw a line with your pencil.
+PENGUIN|A black and white bird that swims but cannot fly.|пінгвін|The penguin jumped into the water.
+PHONE|You use it to call someone or send a text.|телефон|My phone is ringing.
+PIANO|A large musical instrument with black and white keys.|піаніно|My brother plays the piano.
+PICTURE|A drawing or photo you can hang on a wall.|зображення|There is a picture of a cat on the wall.
+PIG|A farm animal that says oink and likes mud.|свиня|The pig is sleeping in the mud.
+PILLOW|You rest your head on it in bed.|подушка|My pillow is soft.
+PINK|The light colour you get when you mix red and white.|рожевий|She chose a pink bag.
+PIZZA|A flat round food with tomato sauce and cheese on top.|піца|We shared a pizza for dinner.
+PLANE|A vehicle with wings that carries people through the sky.|літак|We flew to Spain by plane.
+PLANT|A living thing that grows in soil and usually has leaves.|рослина|I water my plant every week.
+PLATE|A flat round dish you put food on.|тарілка|There is a sandwich on my plate.
+PLAY|To have fun with toys or games.|гратися|The children play in the garden.
+POCKET|A small part of your clothes where you can keep keys.|кишеня|My ticket is in my pocket.
+POTATO|A vegetable that grows under the ground and is used to make chips.|картоплина|I had a baked potato for lunch.
+PUPPY|A young dog.|цуценя|Our puppy likes to run.
+PURPLE|The colour you get when you mix red and blue.|фіолетовий|I have a purple pencil.
+RABBIT|A small animal with long ears that hops.|кролик|The rabbit hid in the grass.
+RAIN|Water that falls from clouds in drops.|дощ|We walked home in the rain.
+READ|To look at words in a book and understand them.|читати|We read a story every night.
+RED|The colour of a ripe tomato.|червоний|The bus is red.
+RICE|Small white or brown grains often served with chicken.|рис|We had rice and fish.
+RIDE|To travel on a bicycle or horse.|їхати верхи або на велосипеді|I ride my bike to the park.
+RING|A small circle of metal you wear on your finger.|каблучка|She wears a gold ring.
+RIVER|Water that flows through the land towards a lake or sea.|річка|A bridge goes over the river.
+ROAD|A long hard surface where cars and buses travel.|дорога|Look both ways before you cross the road.
+ROOF|The top of a house that keeps the rain out.|дах|There is snow on the roof.
+ROOM|A part of a house with its own walls and door.|кімната|This room has a big window.
+RUN|To move on foot faster than you walk.|бігти|We had to run for the bus.
+SAD|How you feel when you are unhappy and want to cry.|сумний|I feel sad when you leave.
+SALAD|A cold dish of fresh vegetables often made with lettuce.|салат|I made a tomato salad.
+SALT|White grains you add to food, often with pepper.|сіль|This soup needs more salt.
+SAND|The tiny grains that cover many beaches.|пісок|We drew lines in the sand.
+SANDWICH|Two slices of bread with food between them.|бутерброд|I packed a cheese sandwich.
+SCARF|A long piece of cloth you wear around your neck.|шарф|My scarf keeps me warm.
+SCHOOL|A place where children go to learn.|школа|Our school is near the park.
+SCISSORS|You use them to cut paper into shapes.|ножиці|I cut the paper with scissors.
+SEA|A large area of salt water where you can swim.|море|We live by the sea.
+SEE|To notice something with your eyes.|бачити|I can see a bird.
+SEVEN|The number of days in a week.|сім|We have seven books.
+SHEEP|A farm animal that gives us wool.|вівця|A sheep stood by the gate.
+SHIRT|A piece of clothing with sleeves and buttons down the front.|сорочка|He wears a white shirt.
+SHOE|You wear one on each foot when you go outside.|черевик|I found my other shoe.
+SHOP|A place where you buy things.|магазин|The shop sells bread and milk.
+SHOWER|You stand under falling water to take one.|душ|I take a shower after football.
+SING|To make music with your voice.|співати|We sing songs at school.
+SISTER|A girl or woman who has the same parents as you.|сестра|My sister likes to dance.
+SIT|To rest on a chair with your knees bent.|сидіти|I like to sit by the window.
+SIX|The number between five and seven.|шість|We saw six ducks.
+SKIRT|A piece of clothing that hangs from the waist around both legs.|спідниця|Her skirt is blue.
+SKY|The space above us where we see clouds and stars.|небо|The sky is clear today.
+SLEEP|To rest with your eyes closed for hours at night.|спати|I sleep for eight hours.
+SMILE|To turn the corners of your mouth up when you are happy.|усміхатися|Your stories make me smile.
+SNOW|Soft white pieces of ice that fall from the sky in winter.|сніг|The children played in the snow.
+SOAP|You use it with water to wash your hands.|мило|We need more soap in the bathroom.
+SOCK|A soft piece of clothing you wear inside a shoe.|шкарпетка|I lost one sock.
+SOFA|A soft seat for two or more people in a living room.|диван|We sat on the sofa.
+SON|A male child in a family.|син|Their son is a student.
+SONG|A piece of music with words you can sing.|пісня|I know this song.
+SOUP|A liquid food you eat with a spoon.|суп|The soup smells good.
+SPEAK|To say words out loud or use a language.|говорити|Do you speak English?
+SPOON|You use it to eat soup or stir tea.|ложка|I need a spoon for my soup.
+SPRING|The season after winter when flowers start to grow.|весна|Tulips open in spring.
+STAR|A point of light you see in the night sky.|зірка|I saw a bright star.
+STREET|A road in a town with buildings along it.|вулиця|We live on a quiet street.
+STUDENT|A person who studies at a school or university.|учень, студент|Every student has a book.
+SUGAR|Sweet white grains you can add to tea.|цукор|I take my tea without sugar.
+SUMMER|The warmest season of the year.|літо|We go to the beach in summer.
+SUN|The bright star that gives us light and heat during the day.|сонце|The sun is shining.
+SUNDAY|The day between Saturday and Monday.|неділя|We visit Grandma on Sunday.
+SWEATER|A warm top with long sleeves, often made of wool.|светр|I put on a warm sweater.
+SWIM|To move through water using your arms and legs.|плавати|Can you swim across the pool?
+TABLE|A piece of furniture you sit around to eat a meal.|стіл|Dinner is on the table.
+TAXI|A car with a driver you pay to take you somewhere.|таксі|We took a taxi home.
+TEA|A hot drink made by putting leaves in water.|чай|Would you like some tea?
+TEACHER|The person who helps a class learn at school.|учитель|Our teacher drew a map.
+TEETH|The hard white parts of your mouth you use to bite food.|зуби|I brush my teeth twice a day.
+TEN|The number of fingers on both hands together.|десять|I can count to ten.
+THREE|The number of sides on a triangle.|три|We have three cats.
+TICKET|You buy it to get on a train or go to the cinema.|квиток|I bought a train ticket.
+TIGER|A large wild cat with black stripes on orange fur.|тигр|The tiger walked slowly.
+TIME|What a clock or watch tells you.|час|What time is it?
+TOMATO|A soft red fruit often used in salads and pizza sauce.|помідор|I put a tomato in the salad.
+TOOTHBRUSH|You use it with toothpaste to clean your teeth.|зубна щітка|I need a new toothbrush.
+TOWEL|You use it to dry yourself after a shower.|рушник|I need a clean towel.
+TOY|Something a child plays with, like a doll or a little car.|іграшка|This is my favourite toy.
+TRAIN|A long vehicle that runs on tracks between stations.|потяг|The train leaves at nine.
+TREE|A tall plant with a wooden trunk and branches.|дерево|A bird lives in that tree.
+TROUSERS|Clothes that cover both legs separately from the waist down.|штани|My trousers are too long.
+TWO|The number of eyes on your face.|два|I have two brothers.
+UMBRELLA|You hold it above your head to keep the rain off.|парасолька|Take an umbrella today.
+UNCLE|Your mother’s or father’s brother.|дядько|My uncle has a farm.
+WALK|To move on foot without running.|ходити|We walk to school together.
+WALL|One of the sides of a room where you can hang a picture.|стіна|The clock is on the wall.
+WASH|To clean something with water.|мити|Please wash your hands.
+WATCH|A small clock you wear on your wrist.|наручний годинник|My watch says six.
+WATER|The clear liquid you drink when you are thirsty.|вода|Please give me some water.
+WEEK|A period of seven days.|тиждень|We have music lessons every week.
+WHITE|The colour of fresh snow.|білий|Our cat is white.
+WIND|Moving air that can blow your hat off.|вітер|The wind blew my hat away.
+WINDOW|You look through its glass to see outside.|вікно|The window is open.
+WINTER|The coldest season of the year.|зима|We play in the snow in winter.
+WOMAN|An adult female person.|жінка|The woman is carrying a bag.
+WRITE|To put words on paper with a pen or pencil.|писати|Please write your name here.
+YEAR|A period of twelve months.|рік|We moved here last year.
+YELLOW|The colour of a lemon.|жовтий|I have a yellow hat.
+ZEBRA|An animal like a horse with black and white stripes.|зебра|We saw a zebra at the zoo.
+ZOO|A place where people go to see wild animals from many countries.|зоопарк|We visited the zoo on Saturday.

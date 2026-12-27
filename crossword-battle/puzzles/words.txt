@@ -1,0 +1,440 @@
+ABATE|To become less intense or severe.|вщухати|We waited for the storm to abate before setting sail.
+ACUTE|Keenly perceptive, as a sense of hearing can be.|гострий|She has an acute sense of how audiences react.
+ADEPT|Highly skilled at a particular activity.|вправний|He is adept at spotting flaws in an argument.
+ADROIT|Quick and skilful in handling difficult situations.|спритний|An adroit reply put the interviewer at ease.
+ALOOF|Distant and unwilling to get involved with others.|відсторонений|The new director seemed aloof at first.
+AMEND|To make a formal change to a document or law.|вносити зміни|The committee voted to amend the charter.
+ANOMALY|Something that departs from the usual pattern.|аномалія|The sudden drop in temperature was an anomaly.
+APATHY|A lack of interest or concern.|байдужість|Voter apathy kept turnout low.
+ARCANE|Understood by only a small circle of people.|малозрозумілий|The rules of succession seemed arcane to outsiders.
+ARDOUR|Intense enthusiasm or passion.|запал|She defended the project with surprising ardour.
+ASSERT|To state something firmly and confidently.|стверджувати|Critics assert that the policy will fail.
+ASTUTE|Good at judging situations and using them to advantage.|кмітливий|Buying the land early was an astute move.
+AUSTERE|Plain and without comforts or decoration.|аскетичний|A single rug softened the austere interior.
+AVERT|To prevent something bad from happening.|відвертати|The talks helped avert a strike.
+BANAL|So familiar and unoriginal as to be dull.|банальний|The speech ended with a banal remark about teamwork.
+BLATANT|Offensively obvious and unconcealed.|кричущий|The referee missed a blatant foul.
+CANDID|Open and honest, even about awkward subjects.|відвертий|I would welcome a candid assessment of my work.
+CEASE|To bring an activity to an end.|припиняти|The factory will cease production in May.
+COERCE|To force someone to act by using threats.|примушувати|They tried to coerce him into signing the papers.
+COGENT|Clear, logical and convincing, as an argument.|переконливий|She made a cogent case for reducing the fee.
+CONCEDE|To admit something reluctantly.|визнавати|I must concede that your estimate was closer.
+CURB|To keep an undesirable tendency under control.|стримувати|The city hopes to curb excessive noise at night.
+DEFER|To put an action off until a later time.|відкладати|We agreed to defer the decision until Friday.
+DEMISE|The end or failure of an institution or practice.|занепад|Online booking hastened the demise of many travel agencies.
+DENOTE|To be a sign or symbol of something.|позначати|Red dots denote towns with a railway station.
+DETER|To discourage action through fear of the consequences.|стримувати|High fines may deter drivers from speeding.
+DEVOUT|Deeply committed to a religious faith.|побожний|Her devout grandfather attended church every morning.
+DILUTE|To weaken the strength or effect of something.|послаблювати|Too many qualifications will dilute your message.
+DISMAL|Extremely poor or disappointing.|жалюгідний|The team made a dismal start to the season.
+DOCILE|Easy to control and unlikely to resist.|слухняний|The usually docile horse refused to move.
+ELATE|To fill someone with great joy.|окриляти|Even a small victory can elate a struggling team.
+ELICIT|To draw out a response or information.|викликати|Her question failed to elicit a reply.
+ELUDE|To escape or remain beyond someone's grasp.|вислизати|The title continued to elude the champion.
+EMINENT|Famous and respected in a particular field.|видатний|An eminent historian delivered the lecture.
+ENACT|To make a proposal into law.|ухвалювати|Parliament may enact new privacy rules this year.
+ENSUE|To happen as a consequence of something.|наставати|Chaos could ensue if the lights went out.
+ENTAIL|To involve something as a necessary consequence.|передбачати|Does the job entail much travel?
+ENTICE|To attract someone by offering something appealing.|заманювати|The shop used free samples to entice customers inside.
+ERRATIC|Changing unpredictably, with no regular pattern.|непередбачуваний|The erratic wind made sailing difficult.
+EVADE|To avoid a question or duty by clever means.|ухилятися|The minister tried to evade the question.
+EXERT|To bring force or influence to bear.|чинити|Local groups can exert pressure on the council.
+FUTILE|Incapable of producing the desired result.|марний|It was futile to argue with a closed door.
+GRIEVANCE|A complaint about unfair treatment.|скарга на несправедливість|The union filed a grievance over unpaid wages.
+HINDER|To make progress more difficult.|перешкоджати|Poor visibility may hinder the rescue effort.
+IMPEL|To drive someone to take action.|спонукати|What could impel a careful man to take such a risk?
+INEPT|Showing a lack of skill or judgement.|невмілий|An inept attempt at humour made things worse.
+INERT|Unable to move or act on its own.|інертний|The engine lay inert on the workshop floor.
+INNATE|Present from birth rather than learned.|вроджений|She has an innate sense of rhythm.
+INTACT|Still whole and undamaged.|неушкоджений|The vase survived the fall intact.
+INTENT|A purpose behind an action, especially in law.|намір|Prosecutors had to prove criminal intent.
+IRONY|A striking contrast between expectation and reality.|іронія|The irony of a fire at the fire station was lost on no one.
+LATENT|Present but not yet visible or active.|прихований|The course revealed a latent talent for design.
+LENIENT|Less strict or severe than expected.|поблажливий|The judge imposed a surprisingly lenient sentence.
+LUCID|Expressed clearly and easy to follow.|ясний|Her lucid explanation settled the debate.
+MEAGRE|Too small in quantity to be adequate.|мізерний|The family survived on a meagre income.
+NOVICE|A person with little experience in an activity.|початківець|Even a novice can master this technique.
+OBSCURE|Little known to the general public.|маловідомий|He quoted an obscure poet from the 1820s.
+OMIT|To leave something out, deliberately or by mistake.|пропускати|Do not omit the date from your letter.
+ORNATE|Elaborately decorated with intricate details.|пишно оздоблений|An ornate mirror hung above the fireplace.
+OVERT|Done openly, without any attempt at concealment.|відкритий|There was no overt hostility between the rivals.
+PLIGHT|A difficult or dangerous predicament.|скрутне становище|The report drew attention to the plight of refugees.
+POISED|Calm and confident under pressure.|врівноважений|She remained poised throughout the interview.
+QUELL|To put an end to unrest or calm a fear.|вгамовувати|The statement did little to quell public anxiety.
+REFUTE|To prove a claim or theory wrong.|спростовувати|One clear counterexample can refute the theory.
+RELENT|To become less strict or harsh.|поступатися|After hours of pleading, his parents began to relent.
+RESIDE|To live in a particular place, formally speaking.|мешкати|Most of the students reside on campus.
+RETAIN|To keep possession or control of something.|зберігати|The founders will retain a majority stake.
+RIGID|Unwilling to bend or adapt to new conditions.|негнучкий|The rigid timetable left no room for delays.
+SCANT|Barely sufficient in amount.|недостатній|There is scant evidence to support that claim.
+SERENE|Peaceful and free from disturbance.|безтурботний|Her face looked serene as she slept.
+SHUN|To deliberately avoid a person or activity.|цуратися|Many writers shun publicity.
+STARK|Strikingly plain or sharply contrasting.|разючий|The figures stand in stark contrast to last year's results.
+SUBTLE|So slight or delicate as to be hard to notice.|ледь помітний|There was a subtle change in his tone.
+SUSTAIN|To keep something going over a period of time.|підтримувати|It is hard to sustain that pace for long.
+TACIT|Understood without being stated directly.|мовчазний|Their silence suggested tacit approval.
+TENET|A core belief or principle of a doctrine.|засадничий принцип|Equality is a central tenet of the movement.
+TERSE|Brief to the point of seeming rude.|сухий і стислий|A terse note on the door told us to leave.
+TRAIT|A distinguishing quality of a person's character.|риса характеру|Patience is a valuable trait in a teacher.
+UNDUE|Greater than is reasonable or necessary.|надмірний|The rule puts undue pressure on small businesses.
+VALID|Logically sound or well founded.|обґрунтований|She raised a valid objection to the proposal.
+VAGUE|Not clearly defined or expressed.|нечіткий|He gave a vague description of the suspect.
+VERGE|The point just before something happens.|межа|The museum was on the verge of closing.
+VIABLE|Capable of working successfully in practice.|життєздатний|Is solar power a viable alternative here?
+WARY|Cautious because of possible danger or trouble.|насторожений|Investors remain wary of the new market.
+YIELD|To give way under pressure.|поступатися|The government refused to yield to demands for cuts.
+ABHOR|To regard with intense disgust.|відчувати огиду до|I abhor the use of animals in these experiments.
+ABJECT|Utter and wretched, as poverty or misery can be.|крайній|Many families lived in abject poverty.
+ABSOLVE|To release someone from blame or guilt.|звільняти від провини|An apology does not absolve you of responsibility.
+ABSTAIN|To refrain deliberately from doing something.|утримуватися|Three members chose to abstain from voting.
+ACCLAIM|Enthusiastic public praise.|визнання|The film won critical acclaim at its premiere.
+ACCRUE|To build up gradually over time, as interest does.|накопичуватися|Interest will accrue on the outstanding balance.
+ACUMEN|The ability to make sound, quick judgements, especially in business.|ділова хватка|Her business acumen helped the company survive.
+ADAGE|A traditional saying that expresses a general truth.|приказка|My grandfather often quoted the old adage about haste making waste.
+ADVERSE|Harmful or unfavourable.|несприятливий|Adverse weather forced the pilots to turn back.
+AFFABLE|Friendly and easy to talk to.|привітний|An affable guide greeted us at the gate.
+AFFINITY|A natural liking for or connection with something.|спорідненість|She felt an immediate affinity with the other musicians.
+AGILE|Able to think quickly and flexibly.|гнучкий|An agile mind is essential in live debate.
+AILMENT|A minor illness or physical complaint.|нездужання|The pharmacist suggested a remedy for my ailment.
+ALLEGE|To claim wrongdoing without yet providing proof.|стверджувати без доказів|Investigators allege that the accounts were altered.
+ALLUDE|To refer to something indirectly.|натякати|Several passages allude to the poet's childhood.
+ALTERCATION|A noisy or heated argument.|сварка|An altercation broke out in the queue.
+AMBIGUOUS|Open to more than one interpretation.|двозначний|The final line of the poem is deliberately ambiguous.
+AMISS|Wrong or out of place.|не так|Nothing seemed amiss when I checked the figures.
+AMPLE|More than enough for a particular need.|більш ніж достатній|There is ample space for a second desk.
+ANALOGY|A comparison used to explain a shared feature.|аналогія|The teacher drew an analogy between a circuit and a water pipe.
+ANECDOTE|A short account of an interesting personal incident.|коротка оповідка|She opened her talk with an anecdote about her first job.
+ANGUISH|Severe mental pain or distress.|душевна мука|His voice shook with anguish as he described the loss.
+ANIMOSITY|Strong hostility or ill will.|ворожість|Years of rivalry had bred deep animosity.
+ANTIDOTE|A substance that neutralises a poison.|протиотрута|The hospital kept an antidote for the venom.
+APPEASE|To calm someone by giving in to their demands.|задобрювати|The concession failed to appease the protesters.
+ARBITRARY|Based on personal whim rather than a clear rule.|довільний|The age limit seems entirely arbitrary.
+ARDUOUS|Demanding great effort over a long period.|виснажливий|It was an arduous climb to the ridge.
+ASPIRE|To aim for a high achievement or position.|прагнути|Many young players aspire to represent their country.
+ASSENT|Formal agreement or approval.|згода|The proposal received the chair's assent.
+ASSUAGE|To make an unpleasant feeling less intense.|вгамовувати|The announcement did little to assuage our fears.
+ATONE|To make amends for a past wrong.|спокутувати провину|He spent years trying to atone for his mistake.
+AUDACITY|Boldness that can seem shocking or rude.|зухвалість|He had the audacity to demand a refund.
+AUGMENT|To increase the size or value of something by adding to it.|збільшувати|She took on translation work to augment her income.
+AVERSE|Strongly opposed or disinclined to something.|несхильний|Our manager is averse to taking risks.
+AWE|A feeling of wonder mixed with deep respect.|благоговіння|We stood in awe of the vast cathedral.
+BAFFLE|To leave someone completely puzzled.|спантеличувати|The strange tracks continue to baffle experts.
+BALMY|Pleasantly warm and gentle, as air can be.|лагідний|We took a walk in the balmy evening air.
+BANE|A persistent source of trouble or unhappiness.|прокляття|Late cancellations are the bane of my working life.
+BARREN|Unable to support much plant life.|неродючий|Only a few shrubs grew on the barren hillside.
+BECKON|To signal with a gesture for someone to come closer.|манити жестом|I saw the usher beckon us towards the front row.
+BELIE|To give a misleading impression of something.|приховувати|His calm words belie his growing frustration.
+BENIGN|Not harmful or dangerous, especially of a growth.|доброякісний|The biopsy showed that the tumour was benign.
+BEREFT|Deprived of something deeply needed.|позбавлений|The team looked bereft of ideas after half-time.
+BESET|To trouble persistently from several sides.|переслідувати|Delays beset the project from the outset.
+BIAS|A tendency to favour one side unfairly.|упередженість|The panel took steps to avoid unconscious bias.
+BLEAK|Offering very little hope for the future.|похмурий|The outlook for local fisheries is bleak.
+BLISS|A state of perfect happiness.|блаженство|After the long journey, a hot bath was pure bliss.
+BOAST|To possess a feature worthy of pride.|пишатися|Few towns can boast such a fine library.
+BOLSTER|To strengthen something by giving it support.|зміцнювати|The coach hoped to bolster the team's confidence.
+BOUT|A short period of intense activity or illness.|напад|A bout of flu kept her at home.
+BREACH|A failure to observe a law or agreement.|порушення|The disclosure was a breach of trust.
+BRISK|Quick and energetic in manner or pace.|жвавий|A brisk walk cleared my head.
+BRITTLE|Hard but liable to break or snap easily.|крихкий|The plastic became brittle in the cold.
+BROOD|To dwell unhappily on a troubling thought.|похмуро розмірковувати|Try not to brood over a single bad review.
+BRUNT|The main force or impact of something unpleasant.|основний удар|Coastal towns bore the brunt of the storm.
+BURGEON|To begin growing or developing rapidly.|бурхливо розвиватися|Independent bookshops began to burgeon in the district.
+CALLOUS|Showing cruel indifference to others' suffering.|черствий|His callous response upset the grieving family.
+CAPRICIOUS|Prone to sudden, unpredictable changes of mood.|примхливий|A capricious ruler could reverse a decree overnight.
+CATALYST|A person or event that triggers significant change.|рушій змін|The strike proved a catalyst for reform.
+CATER|To provide for particular needs or tastes.|задовольняти потреби|The courses cater to learners of all ages.
+CAUSTIC|Bitingly sarcastic and sharply critical.|уїдливий|Her caustic wit earned her a loyal readership.
+CENSURE|An official expression of strong disapproval.|офіційний осуд|The minister faced a vote of censure.
+CHASM|A deep divide between groups or opinions.|прірва|A chasm separates the two parties on taxation.
+CHIDE|To scold someone gently.|картати|She would chide me for leaving my shoes in the hall.
+CHRONIC|Persisting for a long time or constantly recurring.|хронічний|The region suffers from a chronic shortage of nurses.
+CLANDESTINE|Kept secret because it may be illicit.|таємний|The rivals held a clandestine meeting at dawn.
+CLASH|A sharp disagreement between opposing views.|зіткнення|The debate revealed a clash of values.
+CLING|To hold on tightly and refuse to let go.|чіплятися|People often cling to familiar routines in a crisis.
+COAX|To persuade gently and patiently.|вмовляти|We managed to coax the kitten out from under the bed.
+COHERE|To fit together as a unified whole.|утворювати єдине ціле|The scenes cohere into a surprisingly powerful narrative.
+COLOSSAL|Extraordinarily large in size or degree.|величезний|Restoring the palace was a colossal undertaking.
+COMMENCE|To begin, in formal usage.|розпочинатися|Proceedings will commence at noon.
+COMPEL|To make an action necessary or unavoidable.|змушувати|The new rules compel firms to disclose their fees.
+COMPLY|To act in accordance with a request or regulation.|дотримуватися вимог|All bidders must comply with the safety rules.
+CONCISE|Expressing much in very few words.|стислий|Please provide a concise summary of the findings.
+CONDONE|To accept behaviour that is generally considered wrong.|потурати|We cannot condone such treatment of staff.
+CONFER|To grant a title, honour or right.|надавати|Only the senate can confer this distinction.
+CONFIDE|To share something private with a trusted person.|довірятися|She found it hard to confide in her colleagues.
+CONFORM|To behave according to accepted standards or customs.|пристосовуватися|Teenagers often feel pressure to conform.
+CONSENT|Permission given freely for something to happen.|згода|The study required written consent from participants.
+CONTEND|To argue that a particular assertion is true.|стверджувати|Some economists contend that prices will stabilise.
+CONVEY|To express an idea or feeling to others.|передавати|A pause can convey more than a long speech.
+COPIOUS|Abundant in amount or number.|рясний|The reporter took copious notes during the hearing.
+COVERT|Done in secret to avoid being noticed.|прихований|The agency launched a covert investigation.
+COVET|To desire something belonging to another person.|жадати|Many collectors covet her rare first edition.
+CRAVE|To feel an intense longing for something.|палко прагнути|After months at sea, sailors crave fresh fruit.
+CREED|A set of beliefs that guides someone's actions.|кредо|Service to others became his personal creed.
+CULPRIT|The person or thing responsible for a problem.|винуватець|A loose cable turned out to be the culprit.
+CUNNING|Clever at achieving aims by trickery.|хитрий|A cunning merchant persuaded him to pay twice.
+CURTAIL|To cut short or reduce the extent of something.|скорочувати|Heavy rain forced us to curtail our visit.
+CYNICAL|Believing that people act mainly out of self-interest.|цинічний|He grew cynical about promises made during elections.
+DAUNT|To discourage by making a task seem formidable.|лякати|The scale of the challenge did not daunt her.
+DEARTH|A severe shortage of something needed.|брак|There is a dearth of reliable data on the issue.
+DEBASE|To lower the quality or dignity of something.|знецінювати|Personal insults debase public debate.
+DECEIT|Deliberate dishonesty used to mislead someone.|обман|Years of deceit had destroyed their friendship.
+DEEM|To judge or consider something to be a certain way.|вважати|The inspectors may deem the bridge unsafe.
+DEFECT|A fault that prevents something from working properly.|вада|A design defect caused the hinges to fail.
+DEFY|To refuse openly to obey an order or authority.|не коритися|Few dared to defy the governor.
+DEFT|Quick, neat and skilful in movement.|вправний|With a deft flick of the wrist, she turned the pancake.
+DEGRADE|To reduce something in quality or condition.|погіршувати|Harsh detergents can degrade delicate fibres.
+DELUDE|To cause someone to believe something false.|вводити в оману|Do not delude yourself into thinking the work is done.
+DEPLETE|To use up much of a supply.|виснажувати|Repeated droughts can deplete groundwater reserves.
+DEPLORE|To express strong disapproval of something.|засуджувати|We deplore the decision to close the shelter.
+DEPLOY|To position resources for effective use.|розгортати|The service will deploy extra ambulances during the festival.
+DERIDE|To mock someone or something with contempt.|висміювати|Critics were quick to deride the proposal.
+DESOLATE|Empty of people and bleak in appearance.|безлюдний|We crossed a desolate stretch of moorland.
+DEVIATE|To depart from an established course or standard.|відхилятися|The captain refused to deviate from the planned route.
+DEVISE|To invent a method or plan through careful thought.|розробляти|We need to devise a fair way to allocate seats.
+DEXTERITY|Skill in performing precise tasks with the hands.|спритність рук|The tiny stitches required great dexterity.
+DIFFUSE|To spread from a concentrated point in many directions.|поширюватися|New ideas can diffuse rapidly through a community.
+DILEMMA|A difficult choice between competing alternatives.|дилема|The discovery presented the doctor with an ethical dilemma.
+DIMINISH|To become or make something smaller or less important.|зменшувати|One mistake should not diminish her achievement.
+DIRE|Extremely serious and requiring urgent action.|критичний|The village is in dire need of clean water.
+DISCERN|To perceive something that is difficult to detect.|розрізняти|I could barely discern a figure in the fog.
+DISDAIN|A feeling that something is unworthy of respect.|зневага|She made no secret of her disdain for gossip.
+DISPEL|To make doubts or false beliefs disappear.|розвіювати|The evidence helped dispel a persistent myth.
+DISSENT|Disagreement with a prevailing or official view.|незгода|There was little room for dissent within the party.
+DORMANT|Currently inactive but capable of becoming active again.|сплячий|The volcano has been dormant for centuries.
+DUBIOUS|Doubtful about the truth or worth of something.|сповнений сумнівів|I remain dubious about their chances of success.
+DWINDLE|To shrink gradually in size or number.|зменшуватися|Our supplies began to dwindle during the winter.
+EARNEST|Showing a sincere and serious purpose.|щирий|The mayor made an earnest appeal for volunteers.
+ECCENTRIC|Unconventional in a noticeably odd way.|дивакуватий|Our eccentric neighbour keeps a piano in his garden.
+ECLIPSE|To make something seem less impressive by comparison.|затьмарювати|Her later novels would eclipse her early work.
+ECSTATIC|Overwhelmed with happiness or excitement.|у захваті|The fans were ecstatic after the final whistle.
+EERIE|Strange in a way that causes unease.|моторошний|An eerie silence fell over the empty square.
+EFFACE|To erase a mark or remove a trace of something.|стирати|Time could not efface the memory of that day.
+EFFICACY|The ability to produce the intended result.|дієвість|The trial tested the efficacy of the treatment.
+EGREGIOUS|Outstandingly bad, as an inexcusable blunder might be.|грубий, неприпустимий|The audit revealed an egregious accounting error.
+EMBARK|To begin a significant undertaking or journey.|братися|We are about to embark on a major restoration project.
+EMBODY|To give concrete form to an abstract idea.|втілювати|These buildings embody the ideals of the movement.
+EMULATE|To try to match the achievements of someone admired.|наслідувати|Young athletes often strive to emulate their heroes.
+ENDEAVOUR|A serious effort to achieve a difficult aim.|намагання|Mapping the ocean floor is a vast scientific endeavour.
+ENDORSE|To declare public support for a person or proposal.|підтримувати|Several unions agreed to endorse the candidate.
+ENDOW|To provide an institution with a permanent fund.|наділяти коштами|The family plans to endow a scholarship in her name.
+ENGULF|To surround and cover something completely.|поглинати|We watched the fog engulf the harbour.
+ENIGMA|A person or thing that is difficult to understand.|загадка|The artist's sudden disappearance remains an enigma.
+ENMITY|A state of deep and lasting hostility.|ворожнеча|The treaty ended decades of enmity.
+ENRICH|To improve something by adding value or variety.|збагачувати|Guest speakers enrich the programme with fresh perspectives.
+EPHEMERAL|Lasting for only a very short time.|швидкоплинний|The installation explored the ephemeral beauty of ice.
+EPITOME|A perfect example of a particular quality.|уособлення|Her tiny flat was the epitome of elegance.
+EQUITY|Fairness in the treatment of different people.|справедливість|The review aims to promote equity in school funding.
+ERODE|To wear away gradually, materially or figuratively.|підточувати|Repeated scandals can erode public trust.
+ERR|To make a mistake or reach a wrong judgement.|помилятися|Even the most careful judges can err.
+ESCALATE|To become more intense or serious very quickly.|загострюватися|A minor dispute can escalate into a bitter feud.
+ESTEEM|Deep respect and admiration for someone.|повага|Her colleagues hold her in high esteem.
+ETHOS|The characteristic values or spirit of a community.|система цінностей|Cooperation lies at the heart of the school's ethos.
+EVOKE|To bring a feeling or memory to mind.|пробуджувати|Those scents evoke memories of childhood.
+EXCEL|To perform exceptionally well in a field.|відзначатися|Some students excel at independent research.
+EXEMPT|Free from a duty or rule that others must follow.|звільнений від обов’язку|Children under five are exempt from the charge.
+EXILE|Forced absence from one's native country.|вигнання|The poet spent three decades in exile.
+EXPEL|To force someone to leave an institution.|виключати|The college may expel students for serious misconduct.
+EXTOL|To praise something very highly.|звеличувати|Reviewers extol the novel's dry humour.
+FABRICATE|To invent false information to deceive others.|вигадувати|It is unethical to fabricate research findings.
+FACET|One distinct aspect of a complex subject.|грань|The exhibition explores a lesser-known facet of her work.
+FALTER|To lose strength or confidence and start to hesitate.|вагатися|I heard his voice falter as he read the letter.
+FATHOM|To understand something after much thought.|збагнути|I cannot fathom why he refused the offer.
+FEASIBLE|Possible to achieve with the resources available.|здійсненний|A second tunnel is technically feasible but costly.
+FEIGN|To pretend to have a feeling or condition.|удавати|She tried to feign surprise at the announcement.
+FERVOUR|Intense and passionate enthusiasm.|палкість|The crowd sang with patriotic fervour.
+FICKLE|Likely to change loyalties or preferences suddenly.|мінливий|Fashion is a notoriously fickle business.
+FLAWED|Containing a fault that undermines its value.|недосконалий|The verdict rested on flawed evidence.
+FLEETING|Passing so quickly that it is barely noticed.|швидкоплинний|I caught a fleeting glimpse of a fox.
+FLOURISH|To grow or develop vigorously in favourable conditions.|процвітати|Small businesses flourish in this neighbourhood.
+FOSTER|To encourage the growth of a quality or relationship.|сприяти розвитку|The workshop aims to foster trust among colleagues.
+FRAIL|Physically weak and easily hurt.|кволий|After the illness he was too frail to travel.
+FRANK|Speaking plainly and honestly about difficult matters.|відвертий|We had a frank discussion about costs.
+FRAUGHT|Filled with tension, difficulty or danger.|сповнений труднощів|The negotiations were fraught with uncertainty.
+FRUGAL|Careful to avoid wasting money or resources.|ощадливий|A frugal lifestyle allowed them to retire early.
+GARNER|To gather support, attention or praise over time.|здобувати|The petition began to garner widespread support.
+GAUGE|To estimate the extent or strength of something.|оцінювати|It was hard to gauge the mood of the room.
+GAUNT|Very thin and drawn, especially from illness.|виснажений|His gaunt face betrayed months of hardship.
+GENESIS|The origin or beginning of something complex.|зародження|Her diary records the genesis of the novel.
+GIST|The essential meaning of a speech or text.|суть|I missed a few details but understood the gist.
+GLARING|So obvious that it cannot reasonably be overlooked.|разючий|The editor found a glaring omission in the report.
+GLIB|Fluent and confident in a shallow or insincere way.|легковажний, поверховий|A glib answer will not satisfy the panel.
+GRAPPLE|To struggle with a difficult issue or task.|боротися|Schools must grapple with rising energy costs.
+GRIT|Courage and determination in the face of hardship.|стійкість|Finishing the climb took sheer grit.
+GULLIBLE|Easily tricked into believing what others say.|легковірний|Only a gullible buyer would accept that claim.
+HAMPER|To restrict movement or make progress harder.|заважати|Narrow streets hamper access for fire engines.
+HAPLESS|Unfortunate and deserving of sympathy.|нещасний|The hapless traveller missed the last train.
+HARBOUR|To keep a feeling or thought hidden in one's mind.|таїти|Some residents still harbour doubts about the scheme.
+HAUGHTY|Behaving as though superior to others.|зарозумілий|The clerk gave me a haughty stare.
+HEED|To pay careful attention to advice or a warning.|дослухатися до|We should heed the warnings of local guides.
+HERALD|To signal that an important event is approaching.|віщувати|These discoveries may herald a new era in medicine.
+HOARD|To accumulate and hide a supply for future use.|накопичувати про запас|Some people hoard food when storms are forecast.
+HOLLOW|Lacking sincerity, value or real meaning.|порожній|Their apology sounded hollow after so many delays.
+HUBRIS|Excessive pride that can lead to downfall.|надмірна пиха|The expedition failed through a combination of hubris and bad luck.
+HUMANE|Showing compassion and concern for suffering.|гуманний|The shelter provides humane care for injured birds.
+IDLE|Without basis or serious purpose, as a rumour may be.|безпідставний|The claims turned out to be idle speculation.
+IMMINENT|About to happen very soon, often of a threat.|той, що ось-ось настане|Dark clouds suggested that a storm was imminent.
+IMPAIR|To weaken a person's ability or a thing's function.|погіршувати|Lack of sleep can impair judgement.
+IMPLICIT|Suggested or understood without being directly expressed.|неявний|There was an implicit warning in her reply.
+IMPOSE|To force a rule or burden on someone.|накладати|The council voted to impose a temporary ban.
+INCUR|To become liable for a cost or penalty.|нести витрати|You may incur extra charges if you pay late.
+INDUCE|To bring about a particular state or response.|спричиняти|The medicine can induce drowsiness.
+INFAMY|The state of being notorious for a shameful act.|ганьба|The scandal brought lasting infamy to the dynasty.
+INFER|To draw a conclusion from available evidence.|робити висновок|What can we infer from these results?
+INFLICT|To cause someone to suffer pain or damage.|завдавати|A single frost can inflict severe damage on the crop.
+INHIBIT|To restrain or slow down a process.|гальмувати|Low temperatures inhibit the growth of these plants.
+INSIGHT|A deep understanding of a complex matter.|глибоке розуміння|The letters offer insight into the composer's methods.
+INSTIL|To introduce a feeling or value gradually into someone's mind.|прищеплювати|Good teachers instil confidence in their pupils.
+INVOKE|To cite a law or principle as justification.|посилатися на|The lawyer decided to invoke an obscure statute.
+IRATE|Extremely angry, often about unfair treatment.|розлючений|An irate customer demanded to see the manager.
+JADED|Bored or weary after too much of something once enjoyed.|пересичений|Even the most jaded critics applauded the performance.
+JEER|To shout rude and mocking remarks.|глузувати|A few spectators began to jeer at the referee.
+JOLT|A sudden shock that forces a change of mood or awareness.|потрясіння|The news gave the entire industry a jolt.
+KINDLE|To arouse a feeling or spark an interest.|розпалювати|One inspiring lesson can kindle a love of science.
+LAMENT|To express sorrow or regret about something.|оплакувати|Residents lament the loss of the old cinema.
+LAPSE|A temporary failure of memory, judgement or attention.|короткочасний збій|A brief lapse in concentration cost her the match.
+LAVISH|Luxurious and generous to the point of excess.|розкішний|The ambassador hosted a lavish banquet.
+LAX|Not strict or careful enough about standards.|недбалий|The inspection revealed lax safety practices.
+LETHAL|Capable of causing death.|смертельний|The gas can be lethal in enclosed spaces.
+LEVERAGE|Influence that gives an advantage in negotiations.|важіль впливу|The new contract gave workers greater leverage.
+LIAISE|To maintain contact in order to coordinate work.|підтримувати зв’язок|Our team will liaise with local authorities.
+LINGER|To remain longer than expected or necessary.|затримуватися|A faint scent of smoke may linger for days.
+LOATH|Very reluctant to do something.|не схильний, неохочий|She was loath to leave the garden behind.
+LOFTY|Noble or ambitious in aim or principle.|піднесений|The charter sets out lofty ideals of justice.
+LOOM|To appear as a large or threatening prospect.|нависати|Budget cuts loom over the arts sector.
+LURE|An attraction that tempts someone to act.|принада|He could not resist the lure of the open sea.
+LURK|To stay hidden while waiting for an opportunity.|чаїтися|Unexpected costs may lurk in the fine print.
+MAGNATE|A wealthy and influential figure in an industry.|магнат|A shipping magnate funded the new gallery.
+MALICE|A deliberate wish to cause someone harm.|злий умисел|The remark was made without malice.
+MANDATE|Authority granted by voters to carry out a policy.|мандат|The party won a clear mandate for reform.
+MAR|To spoil the appearance or quality of something.|псувати|A few careless errors mar an otherwise fine essay.
+MARGINAL|So small as to make little practical difference.|незначний|The change brought only a marginal improvement.
+MEEK|Quiet and unwilling to challenge others.|сумирний|His meek response surprised the outspoken chair.
+MERE|Used to stress how small or insignificant something is.|усього лише|The journey took a mere ten minutes.
+MERIT|A quality that makes something worthy of praise.|перевага|The proposal has considerable merit.
+METICULOUS|Extremely careful about every small detail.|ретельний|The restoration required meticulous planning.
+MIMIC|To copy another person's speech or movements closely.|наслідувати|The actor could mimic the director's accent perfectly.
+MINUTE|So small as to be almost imperceptible.|крихітний|The sensor detects minute changes in pressure.
+MISERLY|Excessively reluctant to spend money.|скупий|His miserly uncle refused to pay for heating.
+MITIGATE|To reduce the severity of a harmful effect.|пом’якшувати|Trees can mitigate the effects of urban heat.
+MOROSE|Sullen and unwilling to talk.|похмурий|He grew morose after the defeat.
+MUNDANE|Ordinary and lacking excitement.|буденний|Even mundane tasks seemed enjoyable in her company.
+MUSTER|To summon enough courage, strength or support.|зібрати|I could barely muster the courage to speak.
+MUTED|Restrained in expression or intensity.|стриманий|The verdict drew a muted response from the crowd.
+NEGLIGENT|Failing to take proper care when responsible for others.|недбалий|The court found the landlord negligent.
+NIMBLE|Quick and light in movement.|прудкий|Her nimble fingers tied the knots in seconds.
+NOTION|An idea or belief, often rather vague.|уявлення|The evidence challenges a popular notion about memory.
+NUANCE|A subtle distinction in meaning or expression.|нюанс|The translation captures every nuance of the original.
+NURTURE|To care for something so that it develops well.|плекати|Small grants can nurture local talent.
+OBLIGE|To require someone to act because of a rule or duty.|зобов’язувати|The regulations oblige employers to provide training.
+OBSOLETE|No longer used because something newer has replaced it.|застарілий|Digital cameras made much of the old equipment obsolete.
+OMINOUS|Suggesting that something bad is likely to happen.|зловісний|An ominous rumble came from the engine.
+OPAQUE|Impossible to see through, as a material.|непрозорий|The windows were made of opaque glass.
+ORDEAL|A prolonged and deeply distressing experience.|тяжке випробування|Waiting for the verdict was an ordeal.
+OUST|To remove someone from a position of power.|усувати з посади|Shareholders voted to oust the chair.
+OUTSET|The very beginning of an undertaking.|початок|The risks were clear from the outset.
+PARADOX|A seemingly contradictory statement that may be true.|парадокс|The idea that less can be more is a familiar paradox.
+PARITY|Equality in status, value or amount.|рівність|The union demanded pay parity for temporary staff.
+PERIL|Serious and immediate danger.|небезпека|The expedition put their lives in peril.
+PERSIST|To continue in spite of obstacles or opposition.|уперто продовжувати|Why persist with a plan that no one supports?
+PERTAIN|To relate directly to a particular subject.|стосуватися|These records pertain to the sale of the estate.
+PINNACLE|The highest point of success or achievement.|вершина|The award marked the pinnacle of her career.
+PLAUSIBLE|Seeming reasonable enough to be believed.|правдоподібний|He offered a plausible explanation for the delay.
+PLEDGE|A serious public promise or commitment.|урочиста обіцянка|The mayor made a pledge to protect local parks.
+PLUNGE|To fall suddenly and steeply in value or amount.|стрімко падати|Analysts expect demand to plunge in winter.
+POIGNANT|Evoking a keen sense of sadness or regret.|зворушливий|The empty chair was a poignant reminder of his absence.
+PONDER|To consider something deeply and at length.|обмірковувати|She paused to ponder the implications.
+PRAGMATIC|Guided by practical results rather than theory.|прагматичний|The committee took a pragmatic approach to the dispute.
+PRECARIOUS|Unstable and liable to become dangerous.|хиткий|The charity is in a precarious financial position.
+PRECEDE|To come before something in time or order.|передувати|A short introduction will precede the reading.
+PREMISE|An assumption on which an argument is based.|засновок|The argument rests on a false premise.
+PREVAIL|To win out despite opposition or difficulty.|брати гору|In the end, common sense will prevail.
+PRISTINE|In its original, unspoilt condition.|незайманий|The trail winds through pristine forest.
+PROBE|A thorough investigation into a matter.|розслідування|The committee launched a probe into the missing funds.
+PROFOUND|Very deep in significance or effect.|глибокий|The discovery had a profound impact on medicine.
+PROLIFIC|Producing a great deal of creative work.|плідний|A prolific novelist, she published two books a year.
+PRONE|Likely to experience something undesirable.|схильний|This stretch of road is prone to flooding.
+PRUDENT|Careful and sensible about future risks.|розсудливий|It would be prudent to keep a reserve fund.
+QUANDARY|A state of uncertainty about what to do.|скрутне становище|The unexpected offer left him in a quandary.
+QUEST|A long and determined search for something.|пошуки|Her quest for answers took her across Europe.
+RASH|Acting too quickly without considering the risks.|необачний|It would be rash to sell the house now.
+RAVAGE|To cause widespread and severe damage to a place.|спустошувати|Wildfires can ravage an entire valley in hours.
+REBUKE|A sharp expression of disapproval.|догана|The delay earned him a stern rebuke from the judge.
+RECKLESS|Ignoring obvious risks or likely consequences.|безрозсудний|His reckless driving put passengers at risk.
+RECOIL|To draw back suddenly in fear or disgust.|відсахнутися|The smell made me recoil in horror.
+RECTIFY|To put a mistake or fault right.|виправляти|We took immediate steps to rectify the error.
+REDEEM|To restore someone's good standing after a mistake.|реабілітувати|He hoped to redeem himself in the final round.
+REDRESS|To correct an unfair situation or imbalance.|усувати несправедливість|The reforms aim to redress the balance of power.
+REIN|To bring a person or activity under tighter control, with “in”.|приборкувати|The board needs to rein in spending.
+REITERATE|To say something again for emphasis or clarity.|повторювати|Let me reiterate our commitment to safety.
+RELINQUISH|To give up control or possession of something.|відмовлятися від|She agreed to relinquish her claim to the land.
+REMEDY|A means of correcting a problem or injustice.|засіб виправлення|There is no simple remedy for the housing shortage.
+RENDER|To cause someone or something to be in a particular state.|робити|A single error can render the contract invalid.
+REPEL|To drive back an attack or an invading force.|відбивати|The defenders managed to repel the assault.
+REPENT|To feel sincere remorse for wrongdoing.|каятися|He lived long enough to repent of his cruelty.
+REPUDIATE|To reject a claim or belief firmly and publicly.|рішуче відкидати|The authors were quick to repudiate that interpretation.
+RESCIND|To cancel a decision or agreement officially.|скасовувати|The council voted to rescind the order.
+RESILIENT|Able to recover quickly from setbacks.|стійкий|Local businesses proved remarkably resilient during the crisis.
+RESTRAIN|To hold a person or impulse back.|стримувати|I had to restrain the urge to interrupt.
+REVOKE|To withdraw a permission or right officially.|відкликати|The board may revoke the licence.
+RIFE|Widespread in a place, especially of something harmful.|поширений|Rumours were rife after the announcement.
+RIGOUR|Thoroughness and precision in thought or method.|ретельність|The study lacks scientific rigour.
+ROBUST|Strong enough to withstand pressure or difficult conditions.|міцний|We need a robust system that can handle sudden demand.
+RUTHLESS|Determined to succeed without pity for others.|безжальний|The ruthless landlord evicted the entire family.
+SAGA|A long account of complicated or dramatic events.|довга історія|The legal saga finally came to an end.
+SALIENT|Standing out as particularly important or relevant.|найсуттєвіший|She outlined the salient features of the plan.
+SANCTION|A penalty imposed to enforce a rule.|санкція|Suspension is the most severe sanction available.
+SCEPTICAL|Inclined to doubt claims until given convincing evidence.|скептичний|I remain sceptical about the promised savings.
+SCRUTINY|Close and careful examination.|ретельна перевірка|The accounts came under intense scrutiny.
+SECLUDE|To keep someone apart from other people.|усамітнювати|Writers sometimes seclude themselves to finish a book.
+SEVERE|Very harsh in dealing with wrongdoing.|суворий|The court imposed a severe penalty for fraud.
+SHREWD|Showing sharp practical judgement in dealing with people.|проникливий|She proved a shrewd negotiator.
+SHRUG|To raise the shoulders to express indifference or uncertainty.|знизувати плечима|All he could do was shrug and walk away.
+SIMULATE|To imitate real conditions for training or study.|моделювати|The exercise will simulate a power failure.
+SKEW|To distort results so they no longer reflect reality.|викривляти|A small sample can skew the results.
+SLACK|Less active or busy than usual.|млявий|Demand tends to be slack in January.
+SLEEK|Smooth, elegant and streamlined in appearance.|витончений|The new train has a sleek silver exterior.
+SOLEMN|Serious and dignified in manner or tone.|урочистий|The graduates made a solemn promise.
+SOLICIT|To ask formally for help, advice or contributions.|звертатися по|The council will solicit feedback from residents.
+SOUND|Based on reliable reasoning or evidence.|обґрунтований|The plan rests on sound economic principles.
+SPARSE|Thinly scattered or few in number.|рідкий|Vegetation is sparse at this altitude.
+SPUR|To stimulate someone to take action.|спонукати|The prize may spur students to try harder.
+STAGNANT|Showing no growth, movement or development.|застійний|Wages have remained stagnant for years.
+STEER|To guide a discussion or course of events in a chosen direction.|спрямовувати|She tried to steer the conversation towards safer topics.
+STIFLE|To prevent something from developing or being expressed.|придушувати|Excessive rules can stifle creativity.
+STOIC|Enduring pain or hardship without showing distress.|стоїчний|He remained stoic despite the pain.
+STRIVE|To make a sustained effort towards a goal.|прагнути|We strive to provide accurate information.
+SUBDUE|To bring a force or emotion under control.|приборкувати|She struggled to subdue her excitement.
+SUBSIDE|To become less intense or return to a lower level.|спадати|The floodwaters began to subside at dawn.
+SUCCINCT|Briefly and clearly expressed without wasted words.|стислий|The chair gave a succinct account of the debate.
+SURGE|A sudden and substantial rise in quantity.|сплеск|The clinic saw a surge in demand.
+SWAY|To influence someone's judgement or opinion.|впливати на|One speech could sway undecided voters.
+TANGIBLE|Real and concrete enough to be clearly perceived.|відчутний|The scheme has already produced tangible benefits.
+TARNISH|To damage the good reputation of someone or something.|заплямувати|The scandal could tarnish the club's image.
+TEDIOUS|Boring because of length or repetition.|нудний|Copying the records by hand was tedious work.
+TENACIOUS|Determined not to give up despite difficulties.|наполегливий|A tenacious reporter uncovered the truth.
+TENTATIVE|Not yet definite and open to later revision.|попередній|We set a tentative date for the conference.
+THRIVE|To grow strong and healthy in suitable conditions.|процвітати|These herbs thrive in full sunlight.
+THWART|To prevent someone from achieving a goal.|зривати плани|Bad weather could thwart our attempt to reach the summit.
+TOLL|The damage or suffering caused over time.|згубний вплив|Constant travel took a toll on her health.
+TRANSCEND|To go beyond the usual limits of something.|виходити за межі|Great stories transcend cultural boundaries.
+TRIVIAL|Too unimportant to deserve serious attention.|дріб’язковий|The argument began over a trivial detail.
+TURMOIL|A state of great confusion or disorder.|сум’яття|The sudden resignation threw the party into turmoil.
+UNIFY|To bring separate parts together into a single whole.|об’єднувати|The new leader promised to unify the movement.
+UNRAVEL|To work out the meaning of a complex mystery.|розплутувати|It took years to unravel the puzzle.
+UPHOLD|To confirm an earlier decision after review.|залишати в силі|The court voted to uphold the original verdict.
+UTMOST|The greatest degree possible.|найвищий|Please handle the manuscript with the utmost care.
+VANISH|To disappear suddenly and completely.|зникати|I watched the ship vanish into the mist.
+VENERATE|To regard someone with profound respect.|шанувати|Many cultures venerate their ancestors.
+VETO|An official power to block a proposal.|право вето|The president threatened to use her veto.
+VIGILANT|Keeping careful watch for potential danger.|пильний|Residents must remain vigilant during the fire season.
+VIRTUE|A morally admirable personal quality.|чеснота|He regarded honesty as the highest virtue.
+VIVID|Producing a strong and clear image in the mind.|яскравий|She gave a vivid account of the voyage.
+VOID|Having no legal force or effect.|недійсний|The missing signature made the agreement void.
+VOLATILE|Liable to change rapidly and unpredictably.|нестабільний|Fuel prices remain volatile.
+WANE|To decline gradually in strength or influence.|слабшати|Public interest began to wane after the trial.
+WARRANT|To provide sufficient reason for an action.|виправдовувати|The discrepancies warrant further investigation.
+WHIM|A sudden desire with no obvious reason behind it.|примха|On a whim, we took the train to the coast.
+WITHER|To dry up and lose vitality, as a plant might.|в’янути|The flowers began to wither in the heat.
+WRY|Expressing dry, slightly ironic amusement.|іронічний|She gave a wry smile at the absurd suggestion.
+YEARN|To feel a deep and persistent longing.|палко прагнути|I yearn to see the mountains again.
+ZEAL|Great energy and enthusiasm in pursuit of a cause.|завзяття|She approached the task with missionary zeal.

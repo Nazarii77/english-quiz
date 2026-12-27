@@ -1,0 +1,5 @@
+.netlify/
+.env
+.env.*
+.dev.vars*
+__pycache__/

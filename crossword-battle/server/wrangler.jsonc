@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "crossword-rooms",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-26",
+  "vars": { "FRONTEND_ORIGIN": "https://english-quiz-2027.netlify.app" },
+  "secrets": { "required": ["ADMIN_PASSWORD"] },
+  "ratelimits": [
+    { "name": "ROOM_CONNECTIONS", "namespace_id": "4701", "simple": { "limit": 30, "period": 60 } }
+  ],
+  "durable_objects": {
+    "bindings": [{ "name": "ROOMS", "class_name": "GameRoom" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameRoom"] }],
+  // Empty local KV falls back to the bundled boards.
+  "kv_namespaces": [{ "binding": "PUZZLES", "id": "b92f563b3dc64641bd2e88d73891dab2" }],
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true },
+    "traces": { "enabled": true, "head_sampling_rate": 0.01 }
+  }
+}

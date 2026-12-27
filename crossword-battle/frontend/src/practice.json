@@ -1,0 +1,227 @@
+{
+  "id": "1",
+  "rows": 15,
+  "cols": 15,
+  "entries": [
+    {
+      "id": "1d",
+      "number": 1,
+      "row": 0,
+      "col": 0,
+      "direction": "down",
+      "answer": "CANDID",
+      "clue": "Open and honest, even about awkward subjects.",
+      "translation": "відвертий",
+      "example": "I would welcome a candid assessment of my work."
+    },
+    {
+      "id": "2d",
+      "number": 2,
+      "row": 0,
+      "col": 3,
+      "direction": "down",
+      "answer": "COERCE",
+      "clue": "To force someone to act by using threats.",
+      "translation": "примушувати",
+      "example": "They tried to coerce him into signing the papers."
+    },
+    {
+      "id": "3d",
+      "number": 3,
+      "row": 0,
+      "col": 12,
+      "direction": "down",
+      "answer": "EMINENT",
+      "clue": "Famous and respected in a particular field.",
+      "translation": "видатний",
+      "example": "An eminent historian delivered the lecture."
+    },
+    {
+      "id": "4a",
+      "number": 4,
+      "row": 1,
+      "col": 0,
+      "direction": "across",
+      "answer": "ARDOUR",
+      "clue": "Intense enthusiasm or passion.",
+      "translation": "запал",
+      "example": "She defended the project with surprising ardour."
+    },
+    {
+      "id": "5d",
+      "number": 5,
+      "row": 1,
+      "col": 10,
+      "direction": "down",
+      "answer": "LENIENT",
+      "clue": "Less strict or severe than expected.",
+      "translation": "поблажливий",
+      "example": "The judge imposed a surprisingly lenient sentence."
+    },
+    {
+      "id": "6a",
+      "number": 6,
+      "row": 2,
+      "col": 6,
+      "direction": "across",
+      "answer": "VAGUE",
+      "clue": "Not clearly defined or expressed.",
+      "translation": "нечіткий",
+      "example": "He gave a vague description of the suspect."
+    },
+    {
+      "id": "7d",
+      "number": 7,
+      "row": 2,
+      "col": 8,
+      "direction": "down",
+      "answer": "GRIEVANCE",
+      "clue": "A complaint about unfair treatment.",
+      "translation": "скарга на несправедливість",
+      "example": "The union filed a grievance over unpaid wages."
+    },
+    {
+      "id": "8a",
+      "number": 8,
+      "row": 4,
+      "col": 10,
+      "direction": "across",
+      "answer": "INERT",
+      "clue": "Unable to move or act on its own.",
+      "translation": "інертний",
+      "example": "The engine lay inert on the workshop floor."
+    },
+    {
+      "id": "9a",
+      "number": 9,
+      "row": 5,
+      "col": 3,
+      "direction": "across",
+      "answer": "ENTICE",
+      "clue": "To attract someone by offering something appealing.",
+      "translation": "заманювати",
+      "example": "The shop used free samples to entice customers inside."
+    },
+    {
+      "id": "10d",
+      "number": 10,
+      "row": 6,
+      "col": 2,
+      "direction": "down",
+      "answer": "ACUTE",
+      "clue": "Extremely sharp or perceptive.",
+      "translation": "проникливий",
+      "example": "She has an acute sense of how audiences react."
+    },
+    {
+      "id": "11a",
+      "number": 11,
+      "row": 7,
+      "col": 4,
+      "direction": "across",
+      "answer": "BLATANT",
+      "clue": "Offensively obvious and unconcealed.",
+      "translation": "кричущий",
+      "example": "The referee missed a blatant foul."
+    },
+    {
+      "id": "12d",
+      "number": 12,
+      "row": 7,
+      "col": 6,
+      "direction": "down",
+      "answer": "ANOMALY",
+      "clue": "Something that departs from the usual pattern.",
+      "translation": "аномалія",
+      "example": "The sudden drop in temperature was an anomaly."
+    },
+    {
+      "id": "13d",
+      "number": 13,
+      "row": 8,
+      "col": 14,
+      "direction": "down",
+      "answer": "NOVICE",
+      "clue": "A person with little experience in an activity.",
+      "translation": "початківець",
+      "example": "Even a novice can master this technique."
+    },
+    {
+      "id": "14a",
+      "number": 14,
+      "row": 9,
+      "col": 5,
+      "direction": "across",
+      "answer": "CONCEDE",
+      "clue": "To admit something reluctantly.",
+      "translation": "визнавати",
+      "example": "I must concede that your estimate was closer."
+    },
+    {
+      "id": "15d",
+      "number": 15,
+      "row": 9,
+      "col": 11,
+      "direction": "down",
+      "answer": "EXERT",
+      "clue": "To bring force or influence to bear.",
+      "translation": "чинити",
+      "example": "Local groups can exert pressure on the council."
+    },
+    {
+      "id": "16a",
+      "number": 16,
+      "row": 10,
+      "col": 0,
+      "direction": "across",
+      "answer": "AVERT",
+      "clue": "To prevent something bad from happening.",
+      "translation": "відвертати",
+      "example": "The talks helped avert a strike."
+    },
+    {
+      "id": "17d",
+      "number": 17,
+      "row": 10,
+      "col": 4,
+      "direction": "down",
+      "answer": "TRAIT",
+      "clue": "A distinguishing quality of a person's character.",
+      "translation": "риса характеру",
+      "example": "Patience is a valuable trait in a teacher."
+    },
+    {
+      "id": "18a",
+      "number": 18,
+      "row": 12,
+      "col": 2,
+      "direction": "across",
+      "answer": "VIABLE",
+      "clue": "Capable of working successfully in practice.",
+      "translation": "життєздатний",
+      "example": "Is solar power a viable alternative here?"
+    },
+    {
+      "id": "19a",
+      "number": 19,
+      "row": 13,
+      "col": 8,
+      "direction": "across",
+      "answer": "AUSTERE",
+      "clue": "Plain and without comforts or decoration.",
+      "translation": "аскетичний",
+      "example": "A single rug softened the austere interior."
+    },
+    {
+      "id": "20a",
+      "number": 20,
+      "row": 14,
+      "col": 0,
+      "direction": "across",
+      "answer": "ORNATE",
+      "clue": "Elaborately decorated with intricate details.",
+      "translation": "оздоблений",
+      "example": "An ornate mirror hung above the fireplace."
+    }
+  ]
+}
